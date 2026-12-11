@@ -6,6 +6,13 @@
   <description>Bastidores de projetos de dados e IA, dados abertos do Brasil e notas de quem trabalha com engenharia de dados, machine learning e visualização.</description>
   <language>pt-BR</language>
   <item>
+    <title>Uma análise de notas que não envia nada: planilhas lidas no navegador</title>
+    <link>https://juliaroberta.com/blog/bastidores-analise-notas-da-turma/</link>
+    <guid>https://juliaroberta.com/blog/bastidores-analise-notas-da-turma/</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 -0300</pubDate>
+    <description>Como funciona a ferramenta de análise das notas da turma: leitura de .xlsx no navegador, privacidade dos alunos e cores que todo mundo enxerga.</description>
+  </item>
+  <item>
     <title>Como liguei as 68 habilidades da BNCC Computação de um ano para o outro</title>
     <link>https://juliaroberta.com/blog/bastidores-bncc-computacao-em-dados/</link>
     <guid>https://juliaroberta.com/blog/bastidores-bncc-computacao-em-dados/</guid>
