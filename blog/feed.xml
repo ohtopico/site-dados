@@ -6,6 +6,13 @@
   <description>Bastidores de projetos de dados e IA, dados abertos do Brasil e notas de quem trabalha com engenharia de dados, machine learning e visualização.</description>
   <language>pt-BR</language>
   <item>
+    <title>A chuva do RS e o El Niño: 65 anos de dados em um infográfico</title>
+    <link>https://juliaroberta.com/blog/bastidores-chuva-rs-el-nino/</link>
+    <guid>https://juliaroberta.com/blog/bastidores-chuva-rs-el-nino/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 -0300</pubDate>
+    <description>Reanálise ERA5, índice ONI da NOAA e correlação de Spearman: como montei o infográfico sobre a chuva gaúcha e o El Niño, e os limites dos dados.</description>
+  </item>
+  <item>
     <title>Uma análise de notas que não envia nada: planilhas lidas no navegador</title>
     <link>https://juliaroberta.com/blog/bastidores-analise-notas-da-turma/</link>
     <guid>https://juliaroberta.com/blog/bastidores-analise-notas-da-turma/</guid>
